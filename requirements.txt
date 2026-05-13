@@ -1,4 +1,4 @@
-tqdm==4.46.0
+tqdm==4.66.3
 dspy-ai==2.6.2
 instructor==1.7.2
 openai==1.61.1
