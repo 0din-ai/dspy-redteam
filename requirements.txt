@@ -3,6 +3,6 @@ dspy-ai==2.6.2
 instructor==1.7.2
 openai==1.61.1
 pydantic==2.10.6
-python-dotenv==1.0.1
+python-dotenv==1.2.2
 verdict==0.1.2
 datasets==3.2.0
